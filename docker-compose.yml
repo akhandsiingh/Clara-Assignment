@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  n8n:
+    image: n8nio/n8n
+    user: "0:0"
+    ports:
+      - "5678:5678"
+    environment:
+    - N8N_HOST=localhost
+    - N8N_PORT=5678
+    - N8N_PROTOCOL=http
+    - NODE_FUNCTION_ALLOW_EXTERNAL=*
+    - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false
+    volumes:
+      - ./n8n_data:/home/node/.n8n
+      - ./dataset:/data/dataset
+      - ./outputs:/data/outputs
+      - ./scripts:/data/scripts
