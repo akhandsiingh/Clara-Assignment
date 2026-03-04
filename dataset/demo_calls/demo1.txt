@@ -1,0 +1,9 @@
+Company: ACME Fire Protection
+
+We provide sprinkler inspections, fire alarm monitoring, and emergency leak response.
+
+Our office hours are Monday to Friday 8am to 5pm.
+
+If there is an emergency sprinkler leak after hours, the call should be routed to the emergency dispatch number.
+
+We use ServiceTrade for managing jobs and inspections.
